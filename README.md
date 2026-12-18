@@ -43,3 +43,9 @@ Agent-agnostic engineering and verification skills adapted from [`backnotprop/ps
 | [`maintain-verification-skill`](skills/maintain-verification-skill/SKILL.md) | Keep a project's verification skill and feature map honest via source + live passes. |
 | [`how`](skills/how/SKILL.md) | Codebase architecture walkthroughs, runtime flow, and ownership/layering mental models. |
 | [`why`](skills/why/SKILL.md) | Cited design rationale, decision history, and tradeoffs from commits and PR discussions. |
+
+### Web Scraping & Search
+
+| Skill | Description |
+| --- | --- |
+| [`decodo-web-scraping`](skills/decodo-web-scraping/SKILL.md) | Scrape web pages (Markdown/HTML), capture screenshots, run SERP searches, map URLs, and crawl sites with the Decodo CLI. |
