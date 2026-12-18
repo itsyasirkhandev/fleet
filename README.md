@@ -28,3 +28,16 @@ Design, copywriting, accessibility, and responsive layout skills from [`miqdadba
 | [`antislop-copywriting`](skills/antislop-copywriting/SKILL.md) | Headlines, CTAs, tone, fake stats, anti-AI writing, and markdown hygiene. |
 | [`antislop-human`](skills/antislop-human/SKILL.md) | Contrast, keyboard, focus, states, and accessibility affordances (includes contrast checker). |
 | [`antislop-layoutmobile`](skills/antislop-layoutmobile/SKILL.md) | Responsive reflow across screen widths, breakpoints, grids, overflow, and tap targets. |
+
+### Engineering, Testing & Verification
+
+Agent-agnostic engineering and verification skills adapted from [`backnotprop/pstack`](https://github.com/backnotprop/pstack) (Cursor and Grok references removed):
+
+| Skill | Description |
+| --- | --- |
+| [`typescript-best-practices`](skills/typescript-best-practices/SKILL.md) | Type-system discipline, discriminated unions, branded types, and boundary validation (`references/patterns.md`). |
+| [`tdd`](skills/tdd/SKILL.md) | Focused failing-first regression testing workflow for bugs with cheap local test targets. |
+| [`create-verification-skill`](skills/create-verification-skill/SKILL.md) | Generate a project-local verification skill and feature map that drives your app end-to-end. |
+| [`maintain-verification-skill`](skills/maintain-verification-skill/SKILL.md) | Keep a project's verification skill and feature map honest via source + live passes. |
+| [`how`](skills/how/SKILL.md) | Codebase architecture walkthroughs, runtime flow, and ownership/layering mental models. |
+| [`why`](skills/why/SKILL.md) | Cited design rationale, decision history, and tradeoffs from commits and PR discussions. |
