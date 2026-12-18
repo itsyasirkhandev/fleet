@@ -1,2 +1,16 @@
 # fleet
-Centralized repository for AI agent skills, AGENTS.md instructions, prompt workflows, and developer environment setup configurations.
+
+Centralized repository for AI agent skills, `AGENTS.md` instructions, prompt workflows, and developer environment setup configurations.
+
+## Skills
+
+Agent-agnostic PR workflow skills adapted from [`t3dotgg/tstack`](https://github.com/t3dotgg/tstack) for use across Gemini and any coding agent:
+
+| Skill | Description |
+| --- | --- |
+| [`babysit-pr`](skills/babysit-pr/SKILL.md) | Monitor a pull request through review and CI using `scripts/pr-wait.py`. |
+| [`catch-up`](skills/catch-up/SKILL.md) | Get back into flow on an old branch or PR, or drop and clean it up if no longer needed. |
+| [`file-pr`](skills/file-pr/SKILL.md) | File a concise, human-readable pull request with verification details. |
+| [`full-send`](skills/full-send/SKILL.md) | Complete a coding task end-to-end unattended through PR creation, CI/review monitoring, and merge. |
+| [`full-stop`](skills/full-stop/SKILL.md) | Complete a coding task end-to-end until the PR is ready to merge without merging it. |
+| [`leaving-pr-comments`](skills/leaving-pr-comments/SKILL.md) | Format agent-authored GitHub PR comments with consistent attribution. |
