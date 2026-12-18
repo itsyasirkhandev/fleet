@@ -48,4 +48,4 @@ Agent-agnostic engineering and verification skills adapted from [`backnotprop/ps
 
 | Skill | Description |
 | --- | --- |
-| [`decodo-web-scraping`](skills/decodo-web-scraping/SKILL.md) | Scrape web pages (Markdown/HTML), capture screenshots, run SERP searches, map URLs, and crawl sites with the Decodo CLI. |
+| [`brightdata-mcp`](skills/brightdata-mcp/SKILL.md) | Search the web, fetch pages, and run pre-built structured site scrapers via the 9-tool Bright Data MCP profile. |
