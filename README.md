@@ -41,3 +41,7 @@ Agent-agnostic engineering and verification skills adapted from [`backnotprop/ps
 | [`maintain-verification-skill`](skills/maintain-verification-skill/SKILL.md) | Keep a project's verification skill and feature map honest via source + live passes. |
 | [`how`](skills/how/SKILL.md) | Codebase architecture walkthroughs, runtime flow, and ownership/layering mental models. |
 | [`why`](skills/why/SKILL.md) | Cited design rationale, decision history, and tradeoffs from commits and PR discussions. |
+
+---
+
+*Note: This README was written by AI.*
